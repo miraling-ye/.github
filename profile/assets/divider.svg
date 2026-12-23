@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 28" width="100%" height="28">
+  <defs>
+    <linearGradient id="lineGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7b7d2" stop-opacity="0" />
+      <stop offset="65%" stop-color="#f5a8c8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f2cf7e" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="lineGradR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2cf7e" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#f5a8c8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f7b7d2" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="14" x2="352" y2="14" stroke="url(#lineGradL)" stroke-width="1.2" stroke-linecap="round" />
+  <line x1="448" y1="14" x2="760" y2="14" stroke="url(#lineGradR)" stroke-width="1.2" stroke-linecap="round" />
+  <!-- Small left star -->
+  <path d="M368 14 L370.5 11.5 L373 14 L370.5 16.5 Z" fill="#f5a8c8" opacity="0.85" />
+  <!-- Center 4-point star -->
+  <path d="M400 4 L402.4 11.6 L410 14 L402.4 16.4 L400 24 L397.6 16.4 L390 14 L397.6 11.6 Z" fill="#f2cf7e" />
+  <!-- Small right star -->
+  <path d="M427 14 L429.5 11.5 L432 14 L429.5 16.5 Z" fill="#f5a8c8" opacity="0.85" />
+</svg>
